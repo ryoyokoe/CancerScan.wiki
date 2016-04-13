@@ -1,0 +1,2 @@
+- [x] Importing Data
+- [ ] Data Cleansing
